@@ -2,6 +2,6 @@
 
 ## Use Cases
 
-
+[[/design-docs/use-cases.png]]
 
 ## Class Diagrams
