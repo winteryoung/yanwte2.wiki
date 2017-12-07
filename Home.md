@@ -1,1 +1,1 @@
-[Design Documents](DesignDoc)
+[Design Documents](design-doc)
