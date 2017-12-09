@@ -4,6 +4,10 @@
 
 [[/design-docs/use-cases.png]]
 
-## Class Diagrams
+## Core Models
 
 [[/design-docs/classes.png]]
+
+## Critical Procedures
+
+[[/design-docs/obtain-service-instance.png]]
