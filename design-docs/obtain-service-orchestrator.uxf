@@ -6,24 +6,24 @@
     <coordinates>
       <x>70</x>
       <y>40</y>
-      <w>630</w>
+      <w>620</w>
       <h>570</h>
     </coordinates>
     <panel_attributes>title=Obtain service orchestrator (proxy) instance
 obj=User~user
-obj=SeviceOrchestrators~ServiceOrchestrators
-obj=_serviceOrchestrator_~serviceOrchestrator
+obj=SeviceOrchestrator~SO
+obj=_serviceOrchestrator_~so
 
-on=user; on=ServiceOrchestrators
-user-&gt;ServiceOrchestrators: obtain orchestrator
-ServiceOrchestrators-&gt;serviceOrchestrator: load orchestrator proxy instance
-combinedFragment=alt (synchronized)~alt ServiceOrchestrators serviceOrchestrator; serviceOrchestrator: [null]
-on=serviceOrchestrator
-ServiceOrchestrators-&gt;serviceOrchestrator: create proxy which delegates calls to the root combinator
-serviceOrchestrator.&gt;ServiceOrchestrators: return proxy
-off=serviceOrchestrator
+on=user; on=SO
+user-&gt;SO: obtain orchestrator
+SO-&gt;so: load orchestrator proxy instance
+combinedFragment=alt (synchronized)~alt SO so; so: [null]
+on=so
+SO-&gt;so: create proxy which delegates calls to the root combinator
+so.&gt;SO: return proxy
+off=so
 --
-ServiceOrchestrators.&gt;user: return orchestrator</panel_attributes>
+SO.&gt;user: return orchestrator</panel_attributes>
     <additional_attributes/>
   </element>
 </diagram>
