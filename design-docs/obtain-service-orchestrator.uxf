@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLSequenceAllInOne</id>
+    <coordinates>
+      <x>70</x>
+      <y>40</y>
+      <w>630</w>
+      <h>570</h>
+    </coordinates>
+    <panel_attributes>title=Obtain service orchestrator (proxy) instance
+obj=User~user
+obj=SeviceOrchestrators~ServiceOrchestrators
+obj=_serviceOrchestrator_~serviceOrchestrator
+
+on=user; on=ServiceOrchestrators
+user-&gt;ServiceOrchestrators: obtain orchestrator
+ServiceOrchestrators-&gt;serviceOrchestrator: load orchestrator proxy instance
+combinedFragment=alt (synchronized)~alt ServiceOrchestrators serviceOrchestrator; serviceOrchestrator: [null]
+on=serviceOrchestrator
+ServiceOrchestrators-&gt;serviceOrchestrator: create proxy which delegates calls to the root combinator
+serviceOrchestrator.&gt;ServiceOrchestrators: return proxy
+off=serviceOrchestrator
+--
+ServiceOrchestrators.&gt;user: return orchestrator</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

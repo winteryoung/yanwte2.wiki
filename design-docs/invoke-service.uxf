@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLSequenceAllInOne</id>
+    <coordinates>
+      <x>0</x>
+      <y>30</y>
+      <w>1480</w>
+      <h>820</h>
+    </coordinates>
+    <panel_attributes>title=Invoke service
+obj=_serviceOrchestrator_~so
+obj=_root combinator_~rc
+obj=_serviceProviderCombinator_~spc
+obj=_serviceProvider_~sp
+obj=_yanwtePlugin_~yanwtePlugin
+
+on=so; on=rc; on=spc
+so-&gt;rc: invoke root combinator
+rc-&gt;spc: invoke service provider combinator
+combinedFragment=alt (synchronized)~alt spc yanwtePlugin; sp: [null]
+spc-&gt;yanwtePlugin: load service provider
+on=sp
+yanwtePlugin-&gt;sp: load or create service provider
+yanwtePlugin.&gt;spc: return service provider
+--
+spc-&gt;sp: invoke service provider
+sp.&gt;spc: return service provider result
+off=sp
+spc.&gt;rc: return service provider combinator result
+off=spc
+rc-&gt;rc+: combine sub combinators results
+tick=
+rc.&gt;so: return root combinator result
+off=rc</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
