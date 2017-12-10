@@ -10,4 +10,5 @@
 
 ## Critical Procedures
 
-[[/design-docs/obtain-service-instance.png]]
+[[/design-docs/obtain-service-orchestrator.png]]
+[[/design-docs/invoke-service.png]]
