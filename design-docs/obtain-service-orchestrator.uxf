@@ -6,8 +6,8 @@
     <coordinates>
       <x>70</x>
       <y>40</y>
-      <w>620</w>
-      <h>570</h>
+      <w>1040</w>
+      <h>730</h>
     </coordinates>
     <panel_attributes>title=Obtain service orchestrator (proxy) instance
 obj=User~user
@@ -19,7 +19,9 @@ user-&gt;SO: obtain orchestrator
 SO-&gt;so: load orchestrator proxy instance
 combinedFragment=alt (synchronized)~alt SO so; so: [null]
 on=so
-SO-&gt;so: create proxy which delegates calls to the root combinator
+so-&gt;so+: load user defined orchestrator
+tick=
+SO-&gt;so: create proxy which delegates calls to the user defined orchestrator
 so.&gt;SO: return proxy
 off=so
 --
