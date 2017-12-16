@@ -4,10 +4,6 @@
 
 [[/design-docs/use-cases.png]]
 
-## Core Models
-
-[[/design-docs/classes.png]]
-
 ## Critical Procedures
 
 [[/design-docs/obtain-service-orchestrator.png]]
