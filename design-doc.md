@@ -3,9 +3,3 @@
 ## Use Cases
 
 [[/design-docs/use-cases.png]]
-
-## Critical Procedures
-
-[[/design-docs/obtain-service-orchestrator.png]]
-[[/design-docs/load-user-defined-orchestrator.png]]
-[[/design-docs/invoke-service.png]]
